@@ -1,0 +1,12 @@
+{
+  "name": "kader-plus-mock-api",
+  "version": "1.0.0",
+  "description": "Mock REST API Server untuk Kader Plus Mobile (Dashboard Posyandu & SATU SEHAT)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["posyandu", "kader-plus", "mock-api", "satusehat"],
+  "author": "Kader Plus Team",
+  "license": "MIT"
+}
